@@ -12,3 +12,15 @@ export interface Usuario {
   email: string;
   roles: string[]; // en minúscula: "admin", "vendedor", "comprador"
 }
+
+export type RegistroRequest = {
+  nombre: string;
+  email: string;
+  password: string;
+};
+
+export type UsuarioRegistrado = {
+  id: number;
+  nombre: string;
+  email: string;
+};
